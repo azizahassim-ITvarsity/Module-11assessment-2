@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Taste Heaven | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+</head>
+<body>
+  <header>
+    <h1>Welcome to Taste Heaven</h1>
+    <p>Delicious food, made with love.</p>
+    <img src="images/Taste Heaven Logo.png" alt="Taste Heaven Logo" class="logo">
+  </header>
+
+  <main class="categories image-grid">
+    <a href="starters.html" class="category-card">
+      <h2>Starters</h2>
+      <img src="images/starters.jpg" alt="Starters" width="600">
+    </a>
+    <a href="main-meals.html" class="category-card">
+      <h2>Main Meals</h2>
+      <img src="images/main meals.jpg" alt="Main Meals" width="600">
+    </a>
+    <a href="desserts.html" class="category-card">
+      <h2>Desserts</h2>
+      <img src="images/deserts.jpg" alt="Desserts" width="600">
+    </a>
+    <a href="Drinks.html" class="category-card">
+      <h2>Drinks</h2>
+      <img src="images/Drinks.jpg" alt="Drinks" width="600">
+    </a>
+  </main>
+
+  <section class="extras">
+  <h2>Choose Your Extras</h2>
+  <form action="thankyou.html" method="get">
+    <label>
+      <input type="checkbox" name="extras" value="Chips"> Chips
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="extras" value="Soft Drink"> Soft Drink
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="extras" value="Extra Mushrooms"> Extra Mushrooms
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="extras" value="Two Types of Cheese"> Two Types of Cheese
+    </label><br>
+
+    <label>
+      <input type="checkbox" name="extras" value="Pineapple Slice"> Pineapple Slice
+    </label><br><br>
+<section class="extras">
+  <h2>Choose Your Drink</h2>
+  <form action="thankyou.html" method="get">
+
+    
+    <label for="juice">Choose Your Juice:</label><br>
+    <select id="juice" name="juice">
+      <option value="">-- Select Juice --</option>
+      <option value="Orange">Orange Juice</option>
+      <option value="Mango">Mango Juice</option>
+      <option value="Tropical">Tropical Juice</option>
+    </select>
+    <br><br>
+
+    <label for="soda">Choose Your Soda:</label><br>
+    <select id="soda" name="soda">
+      <option value="">-- Select Soda --</option>
+      <option value="Pepsi">Pepsi</option>
+      <option value="Mirinda">Mirinda</option>
+      <option value="Refresh">Refresh</option>
+      <option value="Kingsley">Kingsley</option>
+    </select>
+    <br><br>
+  
+<label for="coffee">Choose Your Coffee:</label><br>
+<select id="coffee" name="coffee">
+  <option value="">-- Select Coffee --</option>
+  <option value="Cappuccino">Cappuccino</option>
+  <option value="Espresso">Espresso</option>
+  <option value="Latte">Latte</option>
+  <option value="Mocha">Mocha</option>
+  <option value="Filtered Coffee">Filtered Coffee</option>
+  <option value="Americano">Americano</option>
+</select>
+<br><br>
+
+<label for="tea">Choose Your Tea:</label><br>
+<select id="tea" name="tea">
+  <option value="">-- Select Tea --</option>
+  <option value="Rooibos">Rooibos Tea</option>
+  <option value="Green">Green Tea</option>
+  <option value="Earl Grey">Earl Grey</option>
+  <option value="Chamomile">Chamomile Tea</option>
+  <option value="English Breakfast">English Breakfast Tea</option>
+  <option value="Peppermint">Peppermint Tea</option>
+</select>
+<br><br>
+
+  </form>
+</section>
+
+  </form>
+</section>
+
+    <section class="order-section">
+  <h2>Order From the Menu</h2>
+  <form action="thankyou.html" method="get">
+    <label for="order">Type Your Order:</label><br>
+    <textarea id="order" name="order" placeholder="E.g. 1x Beef Burger with chips, 1x Orange Juice" rows="5"></textarea>
+    <br><br>
+    <button type="submit">Place Your Order</button>
+  </form>
+</section>
